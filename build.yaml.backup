@@ -10,7 +10,7 @@ targets:
           
       json_serializable|json_serializable:
         generate_for:
-          - lib/models/**
+          - lib/**/*.dart
         options:
           # JSON serialization options
           any_map: false
